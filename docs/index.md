@@ -1,13 +1,10 @@
-# Noemi CheatSheets
-
 ```{toctree}
-:maxdepth: 1
-:glob:
+:maxdepth: 2
 
 betriebssysteme/index
 netzwerk/index
 web/index
 programmierung/index
 tools/index
-glossar
+analyse/index
 ```
