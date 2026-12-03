@@ -8,7 +8,7 @@ Personal knowledge base created during and after my apprenticeship as an applica
 
 Notes, cheat sheets, summaries and explanations of concepts I learned in projects, at school and at work. Every page is short, practical and copy-paste friendly.
 
-**📖 Read online:** https://luethinoemi-ai.github.io/Noemi-CheatSheets/
+**Read online:** https://luethinoemi-ai.github.io/Noemi-CheatSheets/
 
 ## Topics
 
